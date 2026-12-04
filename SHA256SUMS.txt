@@ -1,0 +1,3 @@
+0b2fec7436741d47835f70896323f1d64d234befd9645887fa326ce05f3d7d38  awg-manager_2.21.5+home14-full_aarch64-3.10-kn.ipk
+ebd56edb7a26a101747b50a13df3848612773b0d4717884f05c6c3bc0021cf64  awg-manager_2.21.5+home14-full_mips-3.4-kn.ipk
+c3071d57cbb938409187c7d84e5f534a1253339eab40f22457bd911c0db2df0b  awg-manager_2.21.5+home14-full_mipsel-3.4-kn.ipk
